@@ -11,6 +11,7 @@ Bugfixes:
 
 Features:
 * Added SATA/SAS disk temperature detection on Linux via the `drivetemp` hwmon driver. (PhysicalDisk, Linux)
+* Added the names of Apple A-series SoCs, from the A7 to the A19. (CPU / GPU)
 
 # 2.72.0
 
