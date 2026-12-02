@@ -12,7 +12,7 @@ Bugfixes:
 Features:
 * Added SATA/SAS disk temperature detection on Linux via the `drivetemp` hwmon driver. (PhysicalDisk, Linux)
 * Added iOS, iPadOS and tvOS support, for jailbroken devices. (iOS / tvOS)
-    * Detects OS, Host, Kernel, Uptime, Packages (dpkg, rootful and rootless), Shell, Terminal, CPU, GPU, Display, Memory, Swap, Disk, Local IP and Users. Modules built on macOS-only frameworks report that they are not supported.
+    * Detects OS, Host, Kernel, Uptime, Packages (dpkg, rootful and rootless), Shell, Terminal, CPU, GPU, Display, Memory, Swap, Disk, Local IP, Users and, on iPhone and iPad, Battery. Modules built on macOS-only frameworks report that they are not supported.
     * Build with `-DCMAKE_SYSTEM_NAME=iOS` or `-DCMAKE_SYSTEM_NAME=tvOS`, or with a toolchain that selects the platform through compiler flags alone (Theos, Procursus, clang on the device). Where `codesign` is not available, the executables are signed with `ldid`.
 * Added the names of Apple A-series SoCs, from the A7 to the A19. (CPU / GPU)
 
